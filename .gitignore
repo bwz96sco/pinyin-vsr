@@ -1,0 +1,33 @@
+# Python/local
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.env
+.env.*
+
+# Data/model artifacts
+data/
+datasets/
+checkpoints/
+models/
+weights/
+runs/
+outputs/
+wandb/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.mp4
+*.mov
+*.avi
+*.wav
+*.flac
+
+# OS/editor
+.DS_Store
+*.swp
+*.swo
